@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Business Website</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 20px; }
+    .post { border: 1px solid #ccc; padding: 10px; margin: 10px auto; width: 90%; max-width: 400px; border-radius: 10px; }
+    img { width: 100%; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to My Business!</h1>
+  <p>We sell amazing products at great prices.</p>
+
+  <!-- Example post -->
+  <div class="post">
+    <h2>New Product: Stylish Bag</h2>
+    <img src="IMG-20251111-WA0012.jpg" alt="Stylish Bag">
+    <p>This bag is perfect for travel and everyday use. Get yours today!</p>
+  </div>
+
+  <div class="post">
+    <h2>Our Store is Now Open!</h2>
+    <p>Visit us to explore new arrivals and enjoy discounts!</p>
+  </div>
+</body>
+</html>
